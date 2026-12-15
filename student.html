@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b1d">
+<title>O‘quvchi kabineti — BILIMIYA</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">✦</span><span>BILI<span class="accent">MIYA</span></span></a>
+  <nav class="main-nav"><a href="index.html">Bosh sahifa</a><a class="active" href="student.html">Kabinet</a><a href="profile.html">Profil</a></nav>
+  <div class="header-actions"><button class="btn btn-ghost" data-logout>Chiqish</button></div>
+</header>
+<main class="container dashboard">
+  <div class="dashboard-heading"><div><span class="section-kicker">O‘QUVCHI KABINETI</span><h1>Xush kelibsiz, <span class="gradient-text" data-user-name>O‘quvchi</span>!</h1><p class="muted">O‘qituvchingiz bergan xona kodini kiriting va sinfga qo‘shiling.</p></div><div class="profile-avatar">🎓</div></div>
+  <div class="dashboard-grid">
+    <section class="panel"><span class="section-kicker">MENING XONALARIM</span><strong class="metric" id="studentRoomCount">0</strong><p class="muted">Qo‘shilgan xonalar</p></section>
+    <section class="panel"><span class="section-kicker">UMUMIY XP</span><strong class="metric">0</strong><p class="muted">Yangi o‘quv yo‘lingiz</p></section>
+    <section class="panel"><span class="section-kicker">HOLAT</span><strong class="metric">Faol</strong><p class="muted">O‘rganishga tayyor</p></section>
+    <section class="panel wide">
+      <span class="section-kicker">XONAGA QO‘SHILISH</span><h2>Taklif kodini kiriting</h2>
+      <form id="joinRoomForm" class="room-form">
+        <label>Xona kodi<input name="code" required maxlength="8" placeholder="Masalan: A7K9Q2" autocomplete="off"></label>
+        <button class="btn btn-primary" type="submit">Xonaga qo‘shilish ↗</button>
+      </form>
+      <p class="demo-note">Demo rejim: kod faqat shu brauzerda yaratilgan xonalar bilan ishlaydi. Onlayn sinxronlash uchun server kerak.</p>
+    </section>
+    <section class="panel wide">
+      <span class="section-kicker">MENING XONALARIM</span><h2>O‘quv xonalari</h2>
+      <div id="studentRooms" class="room-list"><p class="muted">Hozircha hech qaysi xonaga qo‘shilmagansiz.</p></div>
+    </section>
+    <section class="panel wide">
+      <span class="section-kicker">TEZKOR BO‘LIMLAR</span>
+      <div class="quick-links"><a href="index.html#subjects">📚 Fanlarni o‘rganish</a><a href="index.html#languages">🌍 Tillar markazi</a><a href="index.html#competitions">🏆 Musobaqalar</a></div>
+    </section>
+  </div>
+</main>
+<script src="assets/js/app.js"></script>
+</body></html>

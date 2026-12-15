@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080b1d">
+<title>O‘qituvchi kabineti — BILIMIYA</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="brand-mark">✦</span><span>BILI<span class="accent">MIYA</span></span></a>
+  <nav class="main-nav"><a href="index.html">Bosh sahifa</a><a class="active" href="teacher.html">O‘qituvchi kabineti</a><a href="profile.html">Profil</a></nav>
+  <div class="header-actions"><button class="btn btn-ghost" data-logout>Chiqish</button></div>
+</header>
+<main class="container dashboard">
+  <div class="dashboard-heading"><div><span class="section-kicker">O‘QITUVCHI KABINETI</span><h1>Xush kelibsiz, <span class="gradient-text" data-user-name>Ustoz</span>!</h1><p class="muted">Virtual sinflaringizni yarating va o‘quvchilarni taklif qiling.</p></div><div class="profile-avatar">👩‍🏫</div></div>
+  <div class="dashboard-grid">
+    <section class="panel"><span class="section-kicker">XONALAR</span><strong class="metric" id="teacherRoomCount">0</strong><p class="muted">Siz yaratgan xonalar</p></section>
+    <section class="panel"><span class="section-kicker">O‘QUVCHILAR</span><strong class="metric" id="teacherStudentCount">0</strong><p class="muted">Xonalaringizdagi a’zolar</p></section>
+    <section class="panel"><span class="section-kicker">HOLAT</span><strong class="metric">Faol</strong><p class="muted">Xona boshqaruvi</p></section>
+    <section class="panel wide">
+      <span class="section-kicker">YANGI VIRTUAL XONA</span><h2>Xona yaratish</h2>
+      <form id="createRoomForm" class="room-form">
+        <label>Xona nomi<input name="name" required maxlength="60" placeholder="Masalan: 8-A matematika"></label>
+        <div class="form-two">
+          <label>Fan
+            <select name="subject" required>
+              <option value="">Fanni tanlang</option><option>Matematika</option><option>Ingliz tili</option><option>Fizika</option><option>Kimyo</option><option>Biologiya</option><option>Tarix</option><option>Informatika</option><option>Boshqa</option>
+            </select>
+          </label>
+          <label>Sinf / daraja<input name="grade" maxlength="30" placeholder="Masalan: 8-sinf"></label>
+        </div>
+        <label>Qisqacha izoh<textarea name="description" rows="3" maxlength="240" placeholder="Xona haqida qisqacha ma’lumot (ixtiyoriy)"></textarea></label>
+        <button class="btn btn-primary" type="submit">＋ Xona yaratish</button>
+      </form>
+      <p class="demo-note">Demo rejim: xonalar shu brauzerda saqlanadi. Turli qurilmalarda ishlashi uchun BILIMIYA backend va ma’lumotlar bazasiga ulanishi kerak.</p>
+    </section>
+    <section class="panel wide">
+      <span class="section-kicker">SIZNING SINFLARINGIZ</span><h2>Yaratilgan xonalar</h2>
+      <div id="teacherRooms" class="room-list"><p class="muted">Hozircha xona yo‘q. Birinchi xonangizni yarating.</p></div>
+    </section>
+  </div>
+</main>
+<script src="assets/js/app.js"></script>
+</body></html>
